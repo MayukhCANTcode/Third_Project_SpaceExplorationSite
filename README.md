@@ -5,15 +5,80 @@ npm install
 npm start
 ```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+🪐 README.md
+# Galaxy Landing Page 🌌
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+A visually appealing **space-themed landing page** built using only **HTML and CSS**.  
+This project explores creative front-end design with minimal code — focusing on typography, layout, and color harmony inspired by the cosmos.
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+---
 
-Happy Coding!
+## 🚀 Overview
+
+The **Galaxy Landing Page** features:
+- A hero section with a galaxy background 🌠  
+- Sci-fi styled typography using the **Orbitron** font  
+- A clean, centered layout with smooth color balance  
+- Simple yet aesthetic button and underline hover effects  
+
+This project was created to practice **modern web design fundamentals** using just HTML and CSS — no frameworks, no JavaScript.
+
+---
+
+## 🧩 Tech Stack
+- **HTML5**
+- **CSS3**
+
+---
+
+## 🖼️ Preview
+
+![screenshot](images/galaxy.webp)  
+*(Example background image — replace with an actual screenshot if available.)*
+
+---
+
+## 🧠 Learning Outcomes
+Through this project, I learned:
+- How to create visually immersive landing pages using background images  
+- The use of text shadows and color contrast for futuristic designs  
+- Consistent styling with custom fonts and minimalist layouts  
+
+---
+
+## 🛠️ Setup Instructions
+
+1. Clone this repository  
+   ```bash
+   git clone https://github.com/yourusername/galaxy-landing-page.git
+
+
+Navigate to the project directory
+
+cd galaxy-landing-page
+
+
+Open index.html in your browser and explore 🌌
+
+💫 Future Enhancements
+
+Add responsive design for mobile devices
+
+Include animations or hover transitions
+
+Add JavaScript for interactivity
+
+🪄 Credits
+
+Font: Orbitron
+
+Background image: Free galaxy image from the web (replace with your own if needed)
+
+⭐ Feel free to fork, star, or use this design for inspiration!
+
+
+---
+
+### ✨ Short Project Description 
+
+> A futuristic, space-themed landing page built using pure HTML and CSS. Features a galaxy background, sci-fi fonts, and clean minimalist design inspired by the beauty of outer space.
